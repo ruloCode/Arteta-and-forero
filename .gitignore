@@ -1,0 +1,12 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Working files (no se publican)
+.learnings/
+extracted-logo/
+
+# Logs
+*.log
